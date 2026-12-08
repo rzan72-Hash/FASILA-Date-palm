@@ -65,4 +65,12 @@ If you use this data, please cite:
 
 ## Team
 
-Taibah University, Data Science program. Supervisor: Dr. Ghada Alharbi.
+Taibah University, Data Science program.
+
+- Remas Mohammed ALmohammdi
+- Huda Emad Alturki
+- Reema Bakr Alahmadi
+- Razan Hashem Al-Juhani
+- Fatimah Abdullah Alnakhli
+- Jana Alaa Abdulrazaq
+- Ebtihaj Mohammed Abdullsattar Abdullah
